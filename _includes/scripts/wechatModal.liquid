@@ -4,6 +4,11 @@
   var wechatModal = document.getElementById('WeChatMod');
   var wechatBtn = document.querySelectorAll('[id="WeChatBtn"]');
 
+  // the navbar is semi-transparent, so the modal must not stay inside it
+  if (wechatModal && wechatModal.parentElement !== document.body) {
+    document.body.appendChild(wechatModal);
+  }
+
   for (var i = 0; i < wechatBtn.length; i++) {
     wechatBtn[i].onclick = function () {
       wechatModal.style.display = 'block';
