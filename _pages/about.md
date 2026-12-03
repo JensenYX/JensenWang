@@ -26,10 +26,10 @@ I'm a Ph.D. student in Computer Science at The Chinese University of Hong Kong, 
 #### Research Interests
 
 - `Interactive Models`:
-  How can a model keep up a live conversation while it works on your request in the background?
+  How can AI listen, think, and act at the same time, the way people do in a real conversation?
 - `Recursive Self-Improvement`:
-  Can a model build its own curriculum and verify its own answers?
+  How can models keep improving on their own, learning from data and feedback they generate themselves?
 - `Omni Language Models`:
-  Can a model hear how something is said, not just what is said?
+  How can one model perceive and reason across speech, sound, vision, and text, and behave well in the real world?
 
 </div>
