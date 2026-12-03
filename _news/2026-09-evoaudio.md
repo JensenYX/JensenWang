@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-New preprint: <a href="https://arxiv.org/abs/2609.27389"><b>EvoAudio</b></a>, where an audio model writes and checks its own training questions, round after round.
+New preprint: <b>EvoAudio</b>, where an audio model writes and checks its own training questions, round after round.
