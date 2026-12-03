@@ -20,7 +20,7 @@ social: true # includes social icons at the bottom of the page
 
 <div class="about-research" markdown="1">
 
-I'm a Ph.D. student in Computer Science at The Chinese University of Hong Kong, Shenzhen, advised by [Prof. Zhizheng Wu](https://drwuz.com/), and a research intern at [Tencent Hunyuan](https://hunyuan.tencent.com/). I work on speech and omni language models, and I want voice assistants that actually listen. Before my Ph.D., I was an algorithm engineer at Alibaba Cloud.
+I'm a Ph.D. student in Computer Science at The Chinese University of Hong Kong, Shenzhen, advised by [Prof. Zhizheng Wu](https://drwuz.com/), and a research intern at [Tencent Hunyuan](https://hunyuan.tencent.com/). I work on speech and omni language models, and I want voice assistants that actually listen. Before my Ph.D., I was an algorithm engineer at Alibaba Cloud. I received my M.Eng. from Shanghai Jiao Tong University and my B.Eng. from Shandong University.
 
 #### Research Interests
 

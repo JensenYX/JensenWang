@@ -10,16 +10,16 @@ nav_order: 2
 
 - <b>Ph.D.</b> in Computer Science
   <ul style="padding-left: 20px;">
-      <li><em>Sep. 2025 - Now</em> &nbsp; | &nbsp; <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong, Shenzhen</a>. Advisor: <a href="https://drwuz.com/">Prof. Zhizheng Wu</a>.</li>
+      <li><em>Sep. 2025 - Now</em> &nbsp; | &nbsp; The Chinese University of Hong Kong, Shenzhen. Advisor: <a href="https://drwuz.com/">Prof. Zhizheng Wu</a>.</li>
   </ul>
 - <b>M.Eng.</b>
   <ul style="padding-left: 20px;">
-      <li><em>Sep. 2020 - Mar. 2023</em> &nbsp; | &nbsp; <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>. Advisor: Prof. Xiaoqi Chen.</li>
+      <li><em>Sep. 2020 - Mar. 2023</em> &nbsp; | &nbsp; Shanghai Jiao Tong University. Advisor: Prof. Xiaoqi Chen.</li>
       <li>Machine learning and computer vision for intelligent manufacturing.</li>
   </ul>
 - <b>B.Eng.</b>
   <ul style="padding-left: 20px;">
-      <li><em>Sep. 2016 - Jun. 2020</em> &nbsp; | &nbsp; <a href="https://www.sdu.edu.cn/">Shandong University</a>.</li>
+      <li><em>Sep. 2016 - Jun. 2020</em> &nbsp; | &nbsp; Shandong University.</li>
   </ul>
 
 <br>
