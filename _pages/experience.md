@@ -30,10 +30,6 @@ nav_order: 2
   <ul style="padding-left: 20px;">
       <li><em>Jan. 2026 - Now</em> &nbsp; | &nbsp; Contributed to Hy-Realtime-3.0, focusing on supervised fine-tuning (SFT): SFT data quality control, improving the model’s core knowledge and reasoning, and enhancing its paralinguistic understanding.</li>
   </ul>
-- <b>Research Assistant</b> -- The Hong Kong Polytechnic University
-  <ul style="padding-left: 20px;">
-      <li><em>Aug. 2024 - Nov. 2024</em> &nbsp; | &nbsp; Worked on graph foundation models and graph reasoning with LLMs, which led to our survey on graph foundation models and the graph-learning benchmark in Findings of ACL 2026.</li>
-  </ul>
 - <b>Algorithm Engineer</b> -- Alibaba Cloud
   <ul style="padding-left: 20px;">
       <li><em>Mar. 2023 - Aug. 2024</em> &nbsp; | &nbsp; Predicted uncorrectable memory errors and server crashes in large-scale cloud clusters from CPU and memory error logs, using machine-learning and BERT-based models.</li>
