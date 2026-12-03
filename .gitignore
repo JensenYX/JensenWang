@@ -1,0 +1,13 @@
+_site
+.bundle
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
+.DS_Store
+.ruby-version
+.tweet-cache
+assets/libs/
+node_modules/
+vendor
+.idea
+dca3ab57cc41d01e5d9b0e634a4707af 2.jpg
