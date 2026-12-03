@@ -48,11 +48,8 @@ nav_order: 2
   <ul style="padding-left: 20px;">
       <li>International Conference on Learning Representations (ICLR), 2027</li>
       <li>Conference on Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track, 2026</li>
-      <li>ACL Rolling Review (ARR), October 2026</li>
-  </ul>
-- <b>Program Committee Member</b>
-  <ul style="padding-left: 20px;">
       <li>AAAI Conference on Artificial Intelligence (AAAI), 2026 and 2027</li>
+      <li>ACL Rolling Review (ARR), October 2026</li>
   </ul>
 
 <br>
